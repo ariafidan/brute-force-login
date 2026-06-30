@@ -1,5 +1,5 @@
 # Brute-Force Login Detector 
-A python tool that detects possible brute-force attacks.
+A Python tool that detects possible brute-force attacks.
 
 <img width="694" height="136" alt="example_output" src="https://github.com/user-attachments/assets/86bdf9ce-a9be-4307-9c83-9fcb26a9d683" />
 
@@ -14,7 +14,7 @@ The algorithm works by determining a possibility of a brute force attack by chec
 python log_analyzer.py
 ```
 
-## Example output:
+## Example Output:
 
 ```
 !! Possible brute-force from 203.0.113.42
@@ -23,7 +23,7 @@ python log_analyzer.py
    5 failures in 17.0 seconds
 ```
 
-## Possible improvements:
+## Possible Improvements:
 
 - Flag accounts targeted by **multiple different IPs**, which can indicate a distributed attack.
 - Accept the log filename as a command-line argument, so any log file can be analyzed (using `sys.argv`)
